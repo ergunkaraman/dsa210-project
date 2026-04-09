@@ -1,0 +1,11 @@
+country,continent,lifeExp,gdpPercap,income_group,oecd_member
+Japan,Asia,82.603,31656.06806,High income,1
+"Hong Kong, China",Asia,82.208,39724.97867,High income,0
+Iceland,Europe,81.757,36180.78919,High income,1
+Switzerland,Europe,81.70100000000002,37506.41907,High income,1
+Australia,Oceania,81.235,34435.367439999995,High income,1
+Spain,Europe,80.941,28821.0637,High income,1
+Sweden,Europe,80.884,33859.74835,High income,1
+Israel,Asia,80.745,25523.2771,High income,1
+France,Europe,80.657,30470.0167,High income,1
+Canada,Americas,80.653,36319.23501,High income,1

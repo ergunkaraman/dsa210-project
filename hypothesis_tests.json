@@ -1,0 +1,24 @@
+{
+  "oecd_vs_non_oecd_lifeExp": {
+    "group_1_mean": 71.85894285714286,
+    "group_0_mean": 55.423433551401864,
+    "difference": 16.435509305741,
+    "t_stat": 36.2042950628375,
+    "p_value": 2.5966827995358324e-201
+  },
+  "landlocked_vs_non_landlocked_lifeExp": {
+    "group_1_mean": 47.949370833333326,
+    "group_0_mean": 61.36379486338798,
+    "difference": -13.414424030054654,
+    "t_stat": -20.87267613111739,
+    "p_value": 3.300797832721061e-67
+  },
+  "anova_continent_lifeExp": {
+    "f_stat": 408.72843267384945,
+    "p_value": 8.323262721685512e-247
+  },
+  "correlation_log_gdp_lifeExp": {
+    "pearson_r": 0.8076178793080669,
+    "p_value": 0.0
+  }
+}

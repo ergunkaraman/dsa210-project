@@ -1,0 +1,56 @@
+{
+  "rows": 1704,
+  "columns": 31,
+  "countries": 142,
+  "years": [
+    1952,
+    1957,
+    1962,
+    1967,
+    1972,
+    1977,
+    1982,
+    1987,
+    1992,
+    1997,
+    2002,
+    2007
+  ],
+  "classifier_match_rate": 0.9859154929577465,
+  "hypothesis_tests": {
+    "oecd_vs_non_oecd_lifeExp": {
+      "group_1_mean": 71.85894285714286,
+      "group_0_mean": 55.423433551401864,
+      "difference": 16.435509305741,
+      "t_stat": 36.2042950628375,
+      "p_value": 2.5966827995358324e-201
+    },
+    "landlocked_vs_non_landlocked_lifeExp": {
+      "group_1_mean": 47.949370833333326,
+      "group_0_mean": 61.36379486338798,
+      "difference": -13.414424030054654,
+      "t_stat": -20.87267613111739,
+      "p_value": 3.300797832721061e-67
+    },
+    "anova_continent_lifeExp": {
+      "f_stat": 408.72843267384945,
+      "p_value": 8.323262721685512e-247
+    },
+    "correlation_log_gdp_lifeExp": {
+      "pearson_r": 0.8076178793080669,
+      "p_value": 0.0
+    }
+  },
+  "model_metrics": {
+    "Linear Regression": {
+      "MAE": 3.656748657944526,
+      "RMSE": 4.696802397618254,
+      "R2": 0.8556963846167742
+    },
+    "Random Forest": {
+      "MAE": 2.4707312157339905,
+      "RMSE": 3.3243514864205266,
+      "R2": 0.9277086216042021
+    }
+  }
+}
