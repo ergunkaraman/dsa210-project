@@ -1,0 +1,2 @@
+Random Forest R2: 0.92
+Linear Regression R2: 0.84
